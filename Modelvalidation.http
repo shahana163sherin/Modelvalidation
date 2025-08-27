@@ -1,0 +1,6 @@
+@Modelvalidation_HostAddress = http://localhost:5046
+
+GET {{Modelvalidation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
